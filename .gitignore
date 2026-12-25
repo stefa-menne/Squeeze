@@ -1,0 +1,10 @@
+.DS_Store
+*.app
+*.icns
+*.dmg
+.build/
+DerivedData/
+build.sh
+build_dmg.sh
+generate_icon.swift
+generate_dmg_bg.swift
